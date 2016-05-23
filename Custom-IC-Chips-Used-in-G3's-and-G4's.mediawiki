@@ -15,9 +15,9 @@ This is not a full and complete list and may not be 100% complete.
 ! USB
 ! CPU Version
 |-
-|PowerMac G3 (Beige Desktops, Minitower and All-in-one)	NA
+|PowerMac G3 (Beige Desktops, Minitower and All-in-one)
+|NA
 |M3979, M4405, M4787
-|
 |Aug-98
 |
 |Grackle
